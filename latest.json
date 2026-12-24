@@ -1,0 +1,21 @@
+{
+  "app": "wc3",
+  "version": 85,
+  "name": "WC3-Slot-Refresher-0.85.zip",
+  "size": 6080991,
+  "sha256": "2640e3b61f034bd1d2a66446db30511ec847672e2b4f883a021199bd6786ca9b",
+  "changes": [
+    "Jede Seite hat jetzt einen Kopf mit Titel, dem Wichtigsten und einem eigenen Bild",
+    "Lobby: Zähler, Spielname, Upload-Balken und Pause-Knopf stehen oben im Kopf",
+    "Lobby: eine Spielerliste statt Wappenreihe plus Tabelle, die Leaver-Warnung sitzt darin",
+    "Lobby: Chat und Protokoll stehen rechts, die Seite passt ohne Scrollen ins Fenster",
+    "Einstellungen in fünf Reitern: Hosten, Einladen, Meldungen, Programm, Daten, mit kürzeren Texten",
+    "Sperrliste: der Schalter „automatisch entfernen“ sitzt jetzt dort statt in den Einstellungen",
+    "Statistik: Kennzahlen im Kopf, „Maps“ heißt „Karten“",
+    "Neue Bilder für Lobby, Statistik, Sperrliste, Einstellungen, Hintergrund und Seitenleiste",
+    "Neues Logo mit Wappen in der Slot-Maschine und neues Programmsymbol",
+    "Eigene Bilder lassen sich ohne Update ausprobieren: Datei in den Datenordner unter „bilder“ legen"
+  ],
+  "commit": "d275b3e97f2e4326d66b97e6d97eb6fb8ce0454c",
+  "built": "2026-12-24T13:30:10+01:00"
+}
