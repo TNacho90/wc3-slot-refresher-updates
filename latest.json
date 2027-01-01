@@ -1,0 +1,17 @@
+{
+  "app": "wc3",
+  "version": 91,
+  "name": "WC3-Slot-Refresher-0.91.zip",
+  "size": 6125300,
+  "sha256": "94e1ac22d390cc0d3754f3b725c91e93b01bd55d8b61c33c67dfb8e72fe423d8",
+  "changes": [
+    "Schnellerer Start: Beim Start werden keine Hilfsprogramme von Windows mehr aufgerufen (bisher sieben Mal reg.exe und einmal PowerShell); das verkürzt auch die Pause bei einem Update",
+    "Während eines Spiels liest das Programm nicht mehr jede Sekunde die Zähler aller laufenden Programme aus, sondern nur noch, solange der Karten-Upload gemessen wird",
+    "Ist Warcraft III zu und kein Fenster offen, ruht die Suche nach Aufzeichnungen, Karten und Kartenprotokollen weitgehend",
+    "Der Downloads-Ordner wird nur noch alle 20 statt alle 5 Sekunden nach Update-Paketen durchgesehen",
+    "Offenes Fenster: Die Prüfung, ob der Slot-Refresher im Spiel eingebunden ist, liest die Dateien nur noch, wenn sie sich geändert haben",
+    "An Aussehen und Bedienung ändert sich nichts"
+  ],
+  "commit": "28c8369a293bd446da5a2eefdea06fd93e793975",
+  "built": "2027-01-01T22:33:00+01:00"
+}
